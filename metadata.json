@@ -1,0 +1,7 @@
+{
+  "name": "StegoMind AI",
+  "description": "An advanced AI-integrated steganography toolbox for hiding data in plain sight, featuring AI image analysis and capacity estimation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
